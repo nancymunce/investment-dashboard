@@ -1,55 +1,55 @@
 {
   "benchmark": {
     "label": "S&P 500",
-    "prevClose": 738.58,
-    "price": 736.24
+    "prevClose": 736.27,
+    "price": 729.61
   },
   "prices": {
     "BND": {
-      "price": 70.66,
-      "prevClose": 70.73
+      "price": 70.65,
+      "prevClose": 70.66
     },
     "COST": {
-      "price": 1056.2,
-      "prevClose": 1053.08
+      "price": 1053.83,
+      "prevClose": 1056.83
     },
     "HON": {
-      "price": 235.93,
-      "prevClose": 234.9
+      "price": 233.21,
+      "prevClose": 236.18
     },
     "JNJ": {
-      "price": 259.57,
-      "prevClose": 259.13
+      "price": 257.93,
+      "prevClose": 259.8
     },
     "JPM": {
-      "price": 311.38,
-      "prevClose": 311.42
+      "price": 308.22,
+      "prevClose": 311.19
     },
     "MSFT": {
-      "price": 461.84,
-      "prevClose": 463.73
+      "price": 462.17,
+      "prevClose": 461.84
     },
     "NEE": {
-      "price": 84.2,
-      "prevClose": 84.14
+      "price": 83.12,
+      "prevClose": 84.15
     },
     "PG": {
-      "price": 175.21,
-      "prevClose": 175.35
+      "price": 173.85,
+      "prevClose": 175.31
     },
     "TSM": {
-      "price": 343.08,
-      "prevClose": 348.03
+      "price": 341.38,
+      "prevClose": 342.59
     },
     "VTI": {
-      "price": 362.79,
-      "prevClose": 363.99
+      "price": 359.52,
+      "prevClose": 362.76
     },
     "VXUS": {
-      "price": 77.98,
-      "prevClose": 78.11
+      "price": 77.57,
+      "prevClose": 77.97
     }
   },
   "source": "sample data \u2014 replaced automatically by the GitHub Action (.github/workflows/update-prices.yml)",
-  "updated": "2026-12-29T20:43:57+00:00"
+  "updated": "2026-12-30T23:40:04+00:00"
 }
